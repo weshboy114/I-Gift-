@@ -1,0 +1,18 @@
+apply plugin: 'com.android.application'
+android {
+    namespace 'com.x.wiper'
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.x.wiper"
+        minSdk 21
+        targetSdk 29
+        versionCode 1
+        versionName "1.0"
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.debug
+        }
+    }
+}
